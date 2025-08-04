@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>flipkart clone</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="flipkart.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="flipkart-media.css">
+  <link rel="stylesheet" href="flipkart-img.css">
+</head>
+
+<body>
+  <header>
+    <div class=" container-fluid main-container">
+      <div class="container flip-img"></div>
+      <!-- search logo-->
+      <div class="container search-main p-0 ">
+        <div class="input-group has-validation">
+          <span class="input-group-text search-logo" id="inputGroupPrepend"><i
+              class="fa-solid fa-magnifying-glass"></i></span>
+          <input class="form-control search-border s-border" list="datalistOptions" id="exampleDataList"
+            placeholder="Type to search...">
+          <datalist id="datalistOptions">
+            <option value="Mobile">
+            <option value="Shoes">
+            <option value="t-Shirt">
+            <option value="Laptop">
+            <option value="Watches">
+          </datalist>
+        </div>
+      </div>
+
+      <!-- login -->
+      <div class="container login-main">
+        <div class="login-logo"><i class="fa-regular fa-circle-user"></i></div>
+        <div class="login"><span>Login</span></div>
+        <div class="login-down-aarow"><i class="fa-solid fa-angle-down"></i></div>
+      </div>
+      <!-- cart -->
+      <div class="cart-main">
+        <div class="cart-logo"><i class="fa-solid fa-cart-arrow-down"></i></div>
+        <div class="cart"> <span>Cart</span></div>
+      </div>
+      <!-- sellers -->
+      <div class="container sellers-main">
+
+        <div class="container sellers-logo"><i class="fa-solid fa-gift"></i></div>
+        <div class="sellers p-0"><span>Become a seller</span></div>
+
+      </div>
+      <!-- three-dot -->
+      <div class="threedot-main">
+        <div class="threedot"><i class="fa-solid fa-ellipsis-vertical"></i></div>
+
+      </div>
+    </div>
+
+  </header><br><br><br>
+  <main>
+    <div class="container-fluid body-main">
+      <div class=" nav-main">
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-1">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/fnav-img-1.webp" alt=""></div>
+                <span> minutes</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-2">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-2.webp" alt=""></div>
+                <span>mobile & tab</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-3">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-3.webp" alt=""></div>
+                <span>fashion</span>
+              </div>
+            </div>
+
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-4">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-4.png" alt=""></div>
+                <span>Electronics</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-5">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-5.png" alt=""></div>
+                <span>Home & furniture</span>
+
+              </div>
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-6">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-6.jpg" alt=""></div>
+                <span>TVs & Appliances</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-7">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-7.png" alt=""></div>
+                <span>Flight Booking</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box-main-8">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-8.webp" alt=""></div>
+                <span>Beauty,Foods</span>
+              </div>
+
+
+            </div>
+          </a>
+        </div>
+        <div class="ancer">
+          <a href="">
+            <div class="container box-main box9">
+              <div class="box">
+                <div class="box-img"><img src="flip-img/nav-img-9.png" alt=""></div>
+                <span>Grocery</span>
+
+              </div>
+
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- *****carousel***** -->
+
+      <div class="carousel-main1">
+        <div id="carouselExampleAutoplaying" class="carousel slide m-0 p-0" data-bs-ride="carousel"
+          data-bs-interval="3000">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="big-p-1.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="big-p-2.jpg" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="big-p-3.jpg" class="d-block w-100" alt="...">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- *** slider 1 ***** -->
+      <div class="content-main">
+        <div class="content"><span class="fw-bold fs-5">Beauty, Food, Toy & More</span></div>
+      </div>
+      <div class="slider-1-main">
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-1.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Soft Toys</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 70% off</div></div>
+              </div>
+              </a>
+            </div>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-2.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Geared Cycles</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 70% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-3.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Coffee Powder</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 80% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-4.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Best Action Toys</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Up to 70% Off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/nav-img-5.png" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Furnitures</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 80% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-6.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Top Stationery</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs49</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-1-img-7.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Food Spreads</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 75% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+      </div>
+      <!-- **** slider-2******* -->
+       <div class="content-main">
+        <div class="content"><span class="fw-bold fs-5">Sports,HealthCare & More</span></div>
+      </div>
+      <div class="slider-1-main">
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-1.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Gloabs</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 70% off</div></div>
+              </div>
+              </a>
+            </div>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-2.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Musical Toys</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Under 199</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-3.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Breakfast Cereal</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 75% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-4.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Tea Powder</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 75% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-5.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Honey</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 75% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-6.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Study Material</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 80% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img slider-2-img"><img src="flip-img/slider-2-img-7.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Dry fruits</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 75% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+      </div>
+      <!-- **** Grid Layout **** -->
+       <div class="container-xxl grid-main ">
+        <div class="row grid-1-row-1 ">
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col ">
+            <!-- grid column-1 -->
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont"><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Make Your home Stylish</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-1"></div></div><div class="img-cont"><div class="img-cont-1">Shoe Rack</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-2"></div></div><div class="img-cont"><div class="img-cont-1">Beds</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-3"></div></div><div class="img-cont"><div class="img-cont-1">Tubs</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-4"></div></div><div class="img-cont"><div class="img-cont-1">Sofa Sets</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+          <!-- grid column-2 -->
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col gx-2">
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont "><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Festival Special</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-5"></div></div><div class="img-cont"><div class="img-cont-1">Topwear</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-6"></div></div><div class="img-cont"><div class="img-cont-1">Wrist Watches</div><div class="img-cont-2 fw-semibold">Min 90% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-7"></div></div><div class="img-cont"><div class="img-cont-1">Women's Saees</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-8"></div></div><div class="img-cont"><div class="img-cont-1">Women's dress</div><div class="img-cont-2 fw-semibold">New Range</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+          <!-- grid column-3 -->
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col">
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont "><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Home Decor & Furnishings</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-9"></div></div><div class="img-cont"><div class="img-cont-1">Wall Clocks</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-10"></div></div><div class="img-cont"><div class="img-cont-1">Torches</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-11"></div></div><div class="img-cont"><div class="img-cont-1">Bedsheets</div><div class="img-cont-2 fw-semibold">Special offer</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-12"></div></div><div class="img-cont"><div class="img-cont-1">Bulbs</div><div class="img-cont-2 fw-semibold">Special offers</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row grid-1-row-1">
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col ">
+            <!-- grid column-1 -->
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont"><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Season's Top Pic</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-13"></div></div><div class="img-cont"><div class="img-cont-1">Dry fruits ,Nuts and seeds</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-14"></div></div><div class="img-cont"><div class="img-cont-1">Cycles</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-15"></div></div><div class="img-cont"><div class="img-cont-1">Bikers Helmets</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-16"></div></div><div class="img-cont"><div class="img-cont-1">Musical Keyboards</div><div class="img-cont-2 fw-semibold">Min 40% Off</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+          <!-- grid column-2 -->
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col">
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont "><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Trending Appliances</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-17"></div></div><div class="img-cont"><div class="img-cont-1">Shavers</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-18"></div></div><div class="img-cont"><div class="img-cont-1">Trimmers</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-19"></div></div><div class="img-cont"><div class="img-cont-1">Hair Dryers</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-20"></div></div><div class="img-cont"><div class="img-cont-1">Televisions</div><div class="img-cont-2 fw-semibold">Min 30% Off</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+          <!-- grid column-3 -->
+          <div class="  col-xl-4 col-md-12 col-12 grid-1-col">
+            <div class=" grid-col-1-main">
+              <div class="row grid-col-1-row ">
+                <div class="col-xl-12 grid-cont "><div class="grid-cont-1"><div class="grid-cont-final fs-5 fw-semibold">Hair & Skin Care</div></div></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-21"></div></div><div class="img-cont"><div class="img-cont-1">Face Wash</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-22"></div></div><div class="img-cont"><div class="img-cont-1">Hair Claw</div><div class="img-cont-2 fw-semibold">Widest range</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-23"></div></div><div class="img-cont"><div class="img-cont-1">Bath Soaps</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+                <div class="col-xl-6 col-md-3 col-sm-6 col-6 grid-formation grid-col-1-img-main"><a href=""><div class="border"><div class="grid-img"><div class="grid-img-finl final-24"></div></div><div class="img-cont"><div class="img-cont-1">Rubbers Bands</div><div class="img-cont-2 fw-semibold">Min 50% Off</div></div></div></a></div>
+              </div>
+            </div>
+          </div>
+        </div>
+       </div>
+       <!-- big-img -->
+        <div><a href=""><div class="big-img"></div></a></div>
+       <!-- slider- 3 -->
+        <div class="content-main">
+        <div class="content"><span class="fw-bold fs-5">Home</span></div>
+      </div>
+      <div class="slider-1-main">
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-1.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Ceiling Lamp </div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 50% off</div></div>
+              </div>
+              </a>
+            </div>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img2.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Pillow</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs199</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-3.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Indoor Plants</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Up to 85% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-4.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Home Decoratives</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs49</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-5.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Mosquito Nets</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs249</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-6.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Sofa Cover</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs399</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-3-img-7.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Curtains</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs199</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+      </div>
+
+      <!-- grid-2-as-row -->
+       <div class="grid-2">
+        <div class="row grid-2-row-main">
+          <div class="col-4 grid-2-clo-main grid-2-clo-main-1"><div class="grid-2-img grid-2-img-1"><a href=""><img src="flip-img/grid-2-img-1.webp" alt=""></div></a></div>
+          <div class="col-4 grid-2-clo-main grid-2-clo-main-2"><div class="grid-2-img grid-2-img-2"><a href=""><img src="flip-img/grid-2-img-2.webp" alt=""></div></a></div>
+          <div class="col-4 grid-2-clo-main grid-2-clo-main-3"><div class="grid-2-img grid-2-img-3"><a href=""><img src="flip-img/grid-2-img-3.webp" alt=""></div></a></div>
+        </div>
+       </div>
+
+       <!-- slider-4 -->
+        <div class="content-main">
+        <div class="content"><span class="fw-bold fs-5">Electronics</span></div>
+      </div>
+      <div class="slider-1-main">
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-1.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Cooling Pad</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs599</div></div>
+              </div>
+              </a>
+            </div>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-2.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Top Keyboards</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs299</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-3.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Best Selling Mouse</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs249</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-4.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Smartwatches</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs3,099</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-5.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Samsung Snapdragon</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Just Rs54,990</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-6.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Designer Cases</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Under Rs199</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-4-img-7.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Multigroomers</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs529</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+      </div>
+
+      <!-- slider - 5 -->
+       <div class="content-main">
+        <div class="content"><span class="fw-bold fs-5">Beauty,Auto,Foods & More</span></div>
+      </div>
+      <div class="slider-1-main">
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-1.jpg" alt=""></div>
+                <div class="slider-cont-1"><div class="slider-cont-1-fin">Car & Bike Accessories</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 30% off</div></div>
+              </div>
+              </a>
+            </div>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-2.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Baby wipes</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs499</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-3.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Pet Food</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">From Rs99</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-4.webp" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Toy & Games</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 80% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-5.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Personal Care</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Under Rs399</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-6.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Health Supplements</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Up to 70% Off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+        <div class="slider-ancer">
+            <div class="slider-1box-main">
+              <a href="">
+              <div class="slider-1-box">
+                <div class="slider-img"><img src="flip-img/slider-5-img-7.jpeg" alt=""></div>
+                <div class="slider-cont-1"> <div class="slider-cont-1-fin">Instruments</div></div>
+                <div class="slider-cont-2 fw-semibold"> <div class="slider-cont-1-fin">Upto 70% off</div></div>
+              </div>
+            </div>
+            </a>
+          </div>
+      </div>
+       
+    </div>
+  </main>
+  <!-- footer -->
+
+  <footer>
+    <div class="sign-in">
+        <div class="fs-2 md-fs-5 sn-cont">
+            See personalized recommendation
+        </div>
+        <div class="sign-in-button"><a href=""><button> Sign in</button></a></div>
+        <div>
+            <div class="new-cust">New customer?<a href="">start here</a></div>
+        </div>
+    </div>
+    <!-- footed-grid -->
+     <div class="black-foot">
+     <div class="footer-grid">
+      <div class="row">
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-1"><div class="cont-hed">ABOUT</div>
+        <a href=""><div class="cont-in">Contect Us</div></a>
+        <a href=""><div class="cont-in">About Us</div></a>
+        <a href=""><div class="cont-in">Carrers</div></a>
+        <a href=""><div class="cont-in">Flipkart Stories</div></a>
+        <a href=""><div class="cont-in">Press</div></a>
+        <a href=""><div class="cont-in">Corporate Information</div></a>
+      </div>
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-2"><div class="cont-hed">GROUP COMPANIES</div>
+        <a href=""><div class="cont-in">Myntra</div></a>
+        <a href=""><div class="cont-in">Cleartrips</div></a>
+        <a href=""><div class="cont-in">Shopsy</div></a>
+      </div>
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-3"><div class="cont-hed">HELP</div>
+        <a href=""><div class="cont-in">Payment</div></a>
+        <a href=""><div class="cont-in">Shipping</div></a>
+        <a href=""><div class="cont-in">Cancellation & Return</div></a>
+        <a href=""><div class="cont-in">FAQ</div></a>
+      </div>
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-4"><div class="cont-hed">CONSUMER POLICY</div>
+        <a href=""><div class="cont-in">Cancellation &Return</div></a>
+        <a href=""><div class="cont-in">Term Of Use</div></a>
+        <a href=""><div class="cont-in">Security</div></a>
+        <a href=""><div class="cont-in">Privacy</div></a>
+        <a href=""><div class="cont-in">Sitemap</div></a>
+        <a href=""><div class="cont-in">Grivance Renderssal</div></a>
+        <a href=""><div class="cont-in">EPR compliance</div></a>
+      </div>
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-5"><div class="cont-hed">Mail us</div>
+        <a href=""><div class="cont-in">Flipkart Internet Private Limited</div></a>
+        <a href=""><div class="cont-in">Building Alyssa,Begonia &</div></a>
+        <a href=""><div class="cont-in">Clove Embassy Tech Village</div></a>
+        <a href=""><div class="cont-in">Outer Ring Road Devara village</div></a>
+        <a href=""><div class="cont-in">Bengaluru,560103</div></a>
+        <a href=""><div class="cont-in">Karnataka,India</div></a>
+        <div class="cont-in-box-main">
+        <a href=""><div class="cont-in-box-1"> Social</div></a>
+        <div class="cont-in-box-2-main">
+        <a href=""><div class="cont-in-box-2"><i class="fa-brands fa-facebook"></i></div></a>
+        <a href=""><div class="cont-in-box-2"><i class="fa-solid fa-xmark"></i></div></a>
+        <a href=""><div class="cont-in-box-2"><i class="fa-brands fa-youtube"></i></div></a>
+        <a href=""><div class="cont-in-box-2"><i class="fa-brands fa-instagram"></i></div></a>
+        </div>
+        </div>
+      </div>
+        <div class="col-lg-4 col-xl-2 col-md-4 sm-12 footer-grid-clm foot-col-6"><div class="cont-hed">Registered Office Address</div>
+        <a href=""><div class="cont-in">Flipkart Internate Private Limited</div></a>
+        <a href=""><div class="cont-in">Building Alyssa,Begonia &</div></a>
+        <a href=""><div class="cont-in">Clove Embassy Tech Village</div></a>
+        <a href=""><div class="cont-in">Outer Ring Road Devara village</div></a>
+        <a href=""><div class="cont-in">Bengaluru,560103</div></a>
+        <a href=""><div class="cont-in">Karnataka,India</div></a>
+        <a href=""><div class="cont-in">CIN : U51109KA2012PTC066107</div></a>
+        <a href=""><div class=" cont-tele">Telephone : <a href="">044-45614700</a>/ <a href="">044-6741500</a></div></a>
+      </div>
+      </div>
+     </div>
+     <!-- bottom foot -->
+      <div class="foot-bottom">
+        <div class="foot-bottom-box"><div class="foot-bottom-box-1"><i class="fa-solid fa-box-archive" style="color: #FFD43B;"></i></i></div><div class="foot-bottom-box-2">Become Seller</div></div>
+        <div class="foot-bottom-box"><div class="foot-bottom-box-1"><i class="fa-solid fa-meteor" style="color: #FFD43B;"></i></i></div><div class="foot-bottom-box-2">Advertise</div></div>
+        <div class="foot-bottom-box"><div class="foot-bottom-box-1"><i class="fa-solid fa-gift" style="color: #FFD43B;"></i></div><div class="foot-bottom-box-2">Gift Cards</div></div>
+        <div class="foot-bottom-box"><div class="foot-bottom-box-1"><i class="fa-solid fa-question" style="color: #FFD43B;"></i></div><div class="foot-bottom-box-2">Help center</div></div>
+        <div class="foot-bottom-box"><div class="foot-bottom-box-2">@ 2007-2005 Flipkart.com</div></div>
+      </div>
+     </div>
+     
+  </footer>
+
+
+</body>
+
+</html>
